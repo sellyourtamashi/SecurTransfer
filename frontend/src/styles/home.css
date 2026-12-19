@@ -1,0 +1,140 @@
+.hero {
+  width: min(var(--wrap), calc(100% - 32px));
+  margin: 0 auto;
+  padding: 96px 0 96px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 3rem;
+}
+.hero-text { display: flex; flex-direction: column; align-items: flex-start; }
+.eyebrow {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+.hero-title {
+  margin: 1rem 0 0;
+  font-size: clamp(2.6rem, 5.4vw, 5.2rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+  white-space: nowrap;
+}
+.hero-subtitle {
+  margin: 1rem 0 0;
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.lead { max-width: 34rem; margin: 1.4rem 0 2rem; font-size: 1.1rem; color: var(--muted); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+.preview {
+  display: grid;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  background: var(--tint);
+  box-shadow: 0 8px 24px rgba(19, 42, 107, 0.06);
+}
+.preview-card,
+.preview-list {
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: #FFFFFF;
+}
+.preview-card { padding: 24px; }
+.preview-head { display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1.3rem; }
+.preview-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: var(--navy);
+  color: #FFFFFF;
+}
+.preview-title { margin: 0; font-weight: 500; }
+.preview-sub { margin: 0; font-size: 0.85rem; color: var(--muted); }
+.preview-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+.preview-mono {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  background: var(--tint);
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.preview-key { margin: 0; font-family: var(--mono); font-size: 1.4rem; font-weight: 500; letter-spacing: 0.1em; }
+.preview-list { list-style: none; margin: 0; padding: 0.4rem 1.2rem; }
+.preview-file { display: flex; align-items: center; gap: 0.8rem; padding: 0.75rem 0; }
+.preview-file + .preview-file { border-top: 1px solid var(--rule); }
+.preview-file-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  border-radius: 9px;
+  background: var(--tint);
+  color: var(--accent);
+}
+.preview-file-text { display: grid; flex: 1; min-width: 0; line-height: 1.3; }
+.preview-file-text strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.95rem; }
+.preview-file-text span { font-size: 0.8rem; color: var(--muted); }
+.preview-file.is-destroyed .preview-file-text strong { color: var(--muted); }
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+.step { padding-top: 20px; border-top: 1px solid rgba(17, 21, 33, 0.12); }
+.step-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.step-num { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); }
+.step-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--navy);
+  color: #FFFFFF;
+}
+.step h3 { margin-bottom: 8px; font-size: 1.25rem; font-weight: 500; }
+.step p { margin: 0; }
+
+.security-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3.5rem 4.5rem; }
+.security-text { margin: 1.6rem 0 0; color: var(--muted); }
+
+.cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+.sheet .cta-title { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+.cta-sub { margin: 0.5rem 0 0; }
+
+@media (max-width: 960px) {
+  .hero { grid-template-columns: 1fr; padding: 48px 0 64px; gap: 40px; }
+  .steps { grid-template-columns: 1fr; }
+  .security-grid { grid-template-columns: 1fr; }
+}

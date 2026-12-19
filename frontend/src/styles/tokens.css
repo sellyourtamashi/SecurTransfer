@@ -1,0 +1,26 @@
+:root {
+  --page: #FFFFFF;
+  --tint: #F4F8FE;
+  --surface: #FFFFFF;
+  --ink: #111521;
+  --muted: #5B6172;
+  --rule: #E3EBF8;
+  --accent: #2340B8;
+  --navy: #132A6B;
+  --navy-2: #1C3680;
+  --cobalt: #2340B8;
+  --sky: #A9BEFF;
+  --green: #1F9D66;
+  --amber: #C7811B;
+  --red: #D14343;
+  --btn-text: #FFFFFF;
+
+  --display: "Bricolage Grotesque Variable", "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-card: 0 1px 2px rgba(19, 42, 107, 0.04), 0 18px 40px rgba(19, 42, 107, 0.07);
+  --shadow-lift: 0 24px 50px rgba(15, 26, 51, 0.18);
+  --wrap: 1180px;
+  --bar-h: 68px;
+}

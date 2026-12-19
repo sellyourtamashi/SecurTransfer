@@ -1,0 +1,38 @@
+.auth {
+  position: relative;
+  width: min(var(--wrap), calc(100% - 32px));
+  min-height: calc(100svh - var(--bar-h) - 7rem);
+  margin: 0 auto 3rem;
+  display: grid;
+  place-items: center;
+}
+.auth-card {
+  width: min(30rem, 100%);
+  margin: 0;
+  padding: clamp(1.75rem, 4vw, 2.6rem);
+  border: 1px solid var(--rule);
+  background: #FFFFFF;
+  box-shadow: var(--shadow-card);
+}
+.auth-title { font-size: clamp(2.2rem, 5vw, 2.9rem); font-weight: 500; letter-spacing: -0.03em; }
+.auth-subtitle { margin: 0.6rem 0 1.8rem; }
+.auth-footer { margin: 1.4rem 0 0; text-align: center; font-size: 0.95rem; color: var(--muted); }
+.auth-footer a { font-weight: 500; color: var(--accent); text-decoration: none; }
+.auth-footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.not-found {
+  min-height: calc(100svh - var(--bar-h) - 7rem);
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1.2rem;
+  text-align: center;
+}
+.not-found-code {
+  margin: 0;
+  font-size: clamp(6rem, 22vw, 13rem);
+  font-weight: 500;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+  color: var(--navy);
+}
+.not-found .muted { margin: 0 0 1rem; font-size: 1.15rem; }
